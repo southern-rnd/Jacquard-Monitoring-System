@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="gTQ3xYm0uL-fWjqJdR7M">
+    <mxGraphModel dx="1414" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-5" edge="1" parent="1" source="ryWtLXzJDpkfdyiV_ibV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ryWtLXzJDpkfdyiV_ibV-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Socket Box" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-3" edge="1" parent="1" source="ryWtLXzJDpkfdyiV_ibV-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ryWtLXzJDpkfdyiV_ibV-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="220 V Line" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-7" edge="1" parent="1" source="ryWtLXzJDpkfdyiV_ibV-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ryWtLXzJDpkfdyiV_ibV-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-11" edge="1" parent="1" source="ryWtLXzJDpkfdyiV_ibV-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ryWtLXzJDpkfdyiV_ibV-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Circuit Breaker (230- 20 A)" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Transformer&amp;nbsp;&lt;div&gt;(220~24 AC)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-15" edge="1" parent="1" source="ryWtLXzJDpkfdyiV_ibV-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ryWtLXzJDpkfdyiV_ibV-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="590" />
+              <mxPoint x="810" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-16" edge="1" parent="1" source="ryWtLXzJDpkfdyiV_ibV-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ryWtLXzJDpkfdyiV_ibV-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="590" />
+              <mxPoint x="390" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-20" edge="1" parent="1" source="ryWtLXzJDpkfdyiV_ibV-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="ryWtLXzJDpkfdyiV_ibV-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Relay" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="On off switch" vertex="1">
+          <mxGeometry height="60" width="120" x="750" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-19" edge="1" parent="1" source="ryWtLXzJDpkfdyiV_ibV-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ryWtLXzJDpkfdyiV_ibV-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Capacitor Board + Power Supply&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="VFD and other Motors" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="ryWtLXzJDpkfdyiV_ibV-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Racking Board/ Mother Board/&lt;div&gt;Signal Board&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="720" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
